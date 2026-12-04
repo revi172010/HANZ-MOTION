@@ -1,35 +1,53 @@
-# Gradle files
-.gradle/
 build/
+.gradle/
+.gradle-user/
 .kotlin/
-
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
 .cxx/
-*.aab
-*.apk
-output-metadata.json
-
-# IntelliJ
-*.iml
 .idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
+*.iml
+local.properties
+.DS_Store
+hs_err_pid*.log
+/third_party/skia/
+.jdk/
+*.apk
+*.aab
+*.dmg
+*.app/
+*.bin
+*.gguf
+/testdata/test4k_hevc.mp4
 *.jks
 *.keystore
-
-# Google Services (e.g. APIs or Firebase)
+*.p12
+*.pem
+*.pfx
+signing.properties
+.env
+.env.*
 google-services.json
-
-# Android Profiling
-*.hprof
+/docs/PUBLISH_AUDIT.md
+/CLAUDE.md
+/tools/agent_copy.sh
+/tools/merge_copy.sh
+/tools/snapshot.sh
+/desktop/
+/tools/publish_forbidden.txt
+/.claude/
+.vscode/
+*.swp
+*.orig
+*.rej
+*.bak
+*.log
+nohup.out
+__pycache__/
+*.pyc
+Thumbs.db
+/docs/DISTRIBUTION.md
+/tools/publish_allowed.txt
+/docs/PROVENANCE.md
+/docs/FILE_FORMAT.md
+/docs/THEMES.md
+/third_party/gn-src/
+docs/REAL_3D.md
